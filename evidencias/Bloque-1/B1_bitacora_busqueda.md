@@ -1,7 +1,5 @@
 # B1 · Bitácora de búsqueda
 
-> 🟨 ⟦COMPLETAR: Registra solo las búsquedas que REALMENTE hiciste (semanas 3 y 4). Las ecuaciones son una propuesta: conserva las que usaste, borra las demás. No inventes fechas ni conteos.⟧
-
 **Inclusión:** revisado por pares u organismo oficial (tesis solo como apoyo), 2021–2025, detección/lectura de placas, estacionamiento indebido o seguimiento vehicular. **Exclusión:** sin DOI/URL que resuelva o sin texto completo.
 
 | # | Fecha | Base | Ecuación | Filtros | Resultados | Incluidos |

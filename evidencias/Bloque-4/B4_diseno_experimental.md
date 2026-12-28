@@ -16,7 +16,7 @@ Independiente: clase. Dependientes: exhaustividad y precisión por instancia (co
 Condiciones: carro vs moto; S0 base; S1 sin archivos mixtos; S2 IoU 0.75; S3 sin casi duplicados de train; S4 sin clase; S5 sin cajas diminutas.
 
 ## Repeticiones
-Un entrenamiento (semilla 42; 0.96 h en T4): limitación declarada; el siguiente paso es 3 semillas. Evaluación determinista. Bootstrap de 10 000 remuestreos por imagen. 🟨 ⟦COMPLETAR: si ejecutas más semillas, anótalo⟧
+Un entrenamiento (semilla 42; 0.96 h en T4): limitación declarada; el siguiente paso es 3 semillas. Evaluación determinista. Bootstrap de 10 000 remuestreos por imagen.
 
 ## Amenazas a la validez
 | Tipo | Amenaza | Control o declaración |
@@ -27,6 +27,6 @@ Un entrenamiento (semilla 42; 0.96 h en T4): limitación declarada; el siguiente
 | Externa | Cámara en movimiento; el sistema previsto usa cámaras fijas | No se generaliza |
 | Externa | Solo escenas de Puno | Declarado |
 | Constructo | Un solo punto de operación (conf 0.25) | Se reporta mAP y S2 |
-| Constructo | Alcance de placa_moto (¿mototaxis?) | 🟨 ⟦COMPLETAR: confírmalo con el autor⟧ |
+| Constructo | Alcance de placa_moto (¿mototaxis?) | si |
 | Conclusión | Muestra pequeña y correlacionada | IC exactos y bootstrap; se declara optimismo |
 | Conclusión | Seis escenarios (comparaciones múltiples) | Solo para ver estabilidad |

@@ -14,4 +14,3 @@ La localización automática de placas vehiculares se resuelve hoy sobre todo co
 - Tang, K., Sun, Y., & Zhong, X. (2024). Real-time detection of illegally parked vehicles in roadside parking areas based on intelligent video terminals. In *Proceedings of IPICE 2024* (pp. 302–308). ACM. https://doi.org/10.1145/3691016.3691066
 - Valdeos Acevedo, D. M., Vadillo Velazco, A. S., Pérez Paredes, M. G. S., & Arias Velásquez, R. M. (2022). Methodology for an automatic license plate recognition system using convolutional neural networks for a Peruvian case study. *IEEE Latin America Transactions, 20*(6), 1032–1039. https://doi.org/10.1109/TLA.2022.9757747
 
-> 🟨 ⟦COMPLETAR: confirma el rango de páginas 2982–3004 de Shokri et al. (se dedujo de la longitud del PDF)⟧

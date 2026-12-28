@@ -18,6 +18,6 @@
 3. **Fuga:** 12 pares casi idénticos entre particiones; los nombres sugieren fotogramas de video repartidos al azar.
 
 ## Confiabilidad y pendientes
-- Una sola ejecución (semilla 42): no se estimó variabilidad. 🟨 ⟦COMPLETAR: si repites con 3 semillas, anota resultados⟧
-- Acuerdo entre anotadores no disponible. 🟨 ⟦COMPLETAR: quién etiquetó y con qué manual; si no se sabe, escribe 'no documentado'⟧
-- Corregir etiquetas y reentrenar (cuadernos *_v2). 🟨 ⟦COMPLETAR: anota si ya los reejecutaste y la fecha⟧
+- Una sola ejecución (semilla 42): no se estimó variabilidad.
+- Acuerdo entre anotadores no disponible.
+- Corregir etiquetas y reentrenar (cuadernos *_v2).

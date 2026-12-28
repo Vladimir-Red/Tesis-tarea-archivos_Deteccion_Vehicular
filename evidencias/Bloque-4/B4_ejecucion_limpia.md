@@ -10,7 +10,7 @@ pip install -r requirements.txt
 bash run_all.sh
 git rev-parse HEAD
 ```
-URL del repositorio: 🟨 ⟦COMPLETAR: URL⟧
+URL del repositorio: https://github.com/Vladimir-Red/Tesis-tarea-archivos_Deteccion_Vehicular
 
 | Paso | Resultado | Qué falló y cómo se resolvió |
 |---|---|---|
