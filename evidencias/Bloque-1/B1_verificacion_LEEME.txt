@@ -1,6 +1,0 @@
-B1_verificacion.png lo debes producir TU, en vivo (no se puede generar por script).
-1. Abre en el navegador: A03 https://doi.org/10.1155/2024/4917097 | A05 https://doi.org/10.1109/TITS.2022.3180225 | A13 https://repositorio.unap.edu.pe/items/4ac5026b-f23c-4ac1-9933-3bab78d88b0b
-2. Comprueba que carga, que título y autores coinciden y que respalda la columna 'aporta'.
-3. Captura con barra de direcciones y fecha/hora visibles y guarda como evidencias/B1_verificacion.png.
-4. Completa en la matriz fecha_verificacion y resuelve_y_respalda_lo_citado. Si una no resuelve, corrígela o retírala.
-⟦COMPLETAR: crear B1_verificacion.png con las tres capturas⟧
