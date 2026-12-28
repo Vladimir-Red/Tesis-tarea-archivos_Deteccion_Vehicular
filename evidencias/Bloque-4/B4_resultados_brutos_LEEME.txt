@@ -1,0 +1,2 @@
+B4_resultados_brutos.csv se transcribio de la salida impresa del cuaderno 03 (4 decimales). El SHA-256 completo del modelo se calculo sobre best.pt.
+Si tienes en Drive el B4_resultados_brutos.csv original, sustituyelo y agrega fecha y commit con src/B4_anexar_commit.py.

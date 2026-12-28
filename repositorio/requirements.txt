@@ -1,0 +1,11 @@
+# versiones registradas en la ejecucion de Colab; si alguna no resuelve, anotalo en B4_ejecucion_limpia.md
+ultralytics==8.4.250
+torch==2.14.1
+torchvision==0.29.1
+numpy==2.4.6
+pandas==2.2.3
+scipy==1.16.3
+matplotlib==3.10.0
+pillow==13.0.0
+opencv-python==5.1.0.95
+pyyaml==6.0.5

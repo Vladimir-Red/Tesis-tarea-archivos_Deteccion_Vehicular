@@ -1,0 +1,4 @@
+objetivo_especifico,hallazgo,evidencia,afirmacion_que_se_sostiene,limite
+OE1 caracterizar y depurar,3 314 filas polígono; 174/51/25 imágenes descartadas por Ultralytics; 12 pares casi idénticos; ⟦COMPLETAR: n de anomalías de B5_bitacora.csv⟧,B5_bitacora.csv; B6_fig2.png,El dataset mezcla formatos de etiqueta y contiene casi duplicados; se marcaron sin borrar.,La causa y el origen de los duplicados no se conocen.
+OE2 desempeño frente a 0.85,Exhaustividad ⟦COMPLETAR: valor e IC⟧; precisión ⟦COMPLETAR: valor⟧,B5_resultados.csv; B6_fig1.png,HP1 ⟦COMPLETAR: se acepta / no se acepta⟧ según límite inferior 95 %.,"Un entrenamiento, prueba pequeña y correlacionada."
+OE3 clases y sensibilidad,"Diferencia ⟦COMPLETAR: valor⟧, h ⟦COMPLETAR: valor⟧; conclusión ⟦COMPLETAR: cambia / no cambia⟧",B5_comparacion_clases.csv; B5_sensibilidad.csv,HP2 ⟦COMPLETAR: se rechaza / no se rechaza⟧,Escenarios exploran decisiones; no son validación independiente.

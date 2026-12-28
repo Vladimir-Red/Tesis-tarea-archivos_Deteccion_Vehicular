@@ -1,0 +1,20 @@
+archivo_o_tabla,variable,descripcion,tipo,unidad,valores_permitidos,codigo_faltante
+crudo images/*.jpg,nombre_archivo,Nombre (fecha + índice de fotograma + hash Roboflow),texto,—,.jpg,—
+crudo images/*.jpg,"ancho_px, alto_px",Dimensiones,entero,píxeles,⟦COMPLETAR: rango según estadisticas_dataset.csv⟧,—
+crudo labels/*.txt,clase_id,"0 = placa_carro, 1 = placa_moto (data.yaml)",entero,—,"0, 1",archivo vacío = sin placas
+crudo labels/*.txt,"cx, cy",Centro de la caja normalizado,decimal,proporción,"[0,1]",—
+crudo labels/*.txt,"w, h",Ancho y alto normalizados,decimal,proporción,"(0,1]",—
+crudo labels/*.txt,poligono,"Filas con clase + pares x,y",lista decimal,proporción,≥3 vértices,—
+crudo data.yaml,"names, nc",Clases y su número,"texto, entero",—,"placa_carro, placa_moto; 2",—
+procesado B5_datos_procesados,particion,Partición del autor,categoría,—,"train, valid, test",—
+procesado,imagen,Nombre de imagen,texto,—,—,—
+procesado,"clase_id, clase",Clase,"entero, categoría",—,0/1,vacío si sin etiquetas
+procesado,formato_fila,Formato original,categoría,—,"caja, poligono",vacío
+procesado,"cx, cy, w, h",Caja (envolvente si era polígono),decimal,proporción,"[0,1]",NaN
+procesado,area_rel,w·h,decimal,proporción,"(0,1]",NaN
+procesado,f_poligono_convertido,1 si se convirtió,binaria,—,"0,1",—
+procesado,f_archivo_mixto,1 si el archivo mezcla cajas y polígonos,binaria,—,"0,1",—
+procesado,f_fuera_de_rango,"1 si había coordenadas fuera de [0,1]",binaria,—,"0,1",—
+procesado,f_caja_diminuta,1 si area_rel < 0.0002,binaria,—,"0,1",—
+procesado,f_imagen_sin_etiquetas,1 si no tiene etiquetas,binaria,—,"0,1",—
+procesado,f_casi_duplicado_train,1 si valid/test casi idéntica a train (Hamming ≤5),binaria,—,"0,1",NaN en train

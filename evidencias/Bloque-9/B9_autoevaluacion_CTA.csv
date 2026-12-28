@@ -1,0 +1,9 @@
+eslabon,nombre_segun_el_curso,nombre_provisional_supuesto,estado_sugerido,motivo,evidencia,estado_final
+E1,⟦COMPLETAR: nombre oficial del eslabón según el libro del curso⟧,Pregunta e hipótesis,Íntegro,"Pregunta, HP1, HP2 y umbral justificado",B4_diseno_experimental.md,⟦COMPLETAR: Íntegro / Parcial / Roto⟧
+E2,⟦COMPLETAR: nombre oficial del eslabón según el libro del curso⟧,Datos crudos y procedencia,Parcial,"Hay hash; falta autor, fecha y etiquetado",B3_hashes_crudos.txt; B3_ficha_recoleccion.md,⟦COMPLETAR: Íntegro / Parcial / Roto⟧
+E3,⟦COMPLETAR: nombre oficial del eslabón según el libro del curso⟧,Preparación y calidad,Parcial hasta ejecutar,Script y bitácora listos,src/B5_preparar_analizar.py; B5_bitacora.csv; ⟦COMPLETAR: commit⟧,⟦COMPLETAR: Íntegro / Parcial / Roto⟧
+E4,⟦COMPLETAR: nombre oficial del eslabón según el libro del curso⟧,Análisis,Parcial hasta ejecutar,Análisis definido; faltan resultados,B5_resultados.csv; B5_comparacion_clases.csv,⟦COMPLETAR: Íntegro / Parcial / Roto⟧
+E5,⟦COMPLETAR: nombre oficial del eslabón según el libro del curso⟧,Resultados y sensibilidad,Parcial hasta ejecutar,Seis escenarios definidos,B5_sensibilidad.csv,⟦COMPLETAR: Íntegro / Parcial / Roto⟧
+E6,⟦COMPLETAR: nombre oficial del eslabón según el libro del curso⟧,Figuras,Parcial hasta ejecutar,Scripts con trazabilidad por hash,B6_fig1.png; B6_fig2.png; B6_trazabilidad.csv,⟦COMPLETAR: Íntegro / Parcial / Roto⟧
+E7,⟦COMPLETAR: nombre oficial del eslabón según el libro del curso⟧,Interpretación y discusión,Parcial,Redactada con marcas,B6_interpretacion.md; B7_discusion_conclusiones.md,⟦COMPLETAR: Íntegro / Parcial / Roto⟧
+E8,⟦COMPLETAR: nombre oficial del eslabón según el libro del curso⟧,Conclusiones y manuscrito,Parcial,Dependen de B5,B7_discusion_conclusiones.md; B8_resumen_abstract.md,⟦COMPLETAR: Íntegro / Parcial / Roto⟧
